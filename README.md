@@ -18,6 +18,7 @@ A private, portable personal knowledge system for local-first notes, project con
 - `03_Projects/`: project briefs, status, decisions, and handoff notes.
 - `04_AI_Context/`: platform-neutral instructions and AI-specific adapters.
 - `05_Workflows/`: capture, review, backup, and recovery procedures.
+- `06_Agency_Agents/`: optional specialist-agent catalog integration guide.
 - `99_Templates/`: reusable Markdown templates.
 
 ## First setup

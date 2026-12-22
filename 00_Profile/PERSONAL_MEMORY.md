@@ -1,6 +1,6 @@
 # Personal context / 个人记忆
 
-Updated: 2026-12-22. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
+Updated: 2026-12-23. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
 
 ## 学习
 - 大学期末复习：通信原理、激光原理与技术、信息光学原理。需要面向中国大学生的突击复习工作台。
@@ -31,3 +31,6 @@ Updated: 2026-12-22. Public-safe, user-authorized summary; not a complete chat e
 ## 2026-12-22 项目增量
 - Personal AI OS：公开仓库已建立个人记忆文件与通用 Agent 规则；已配置定期增量归档，实际同步结果以提交及回读为准。跨平台仍需各自授予文件读取权限。
 - 专家 Agent 协作：探索 Agency Agents 角色目录；仓库已记录可选集成方案（见 `06_Agency_Agents/README.md`），按任务选择角色，保留统一隐私与变更控制规则。当前仅确认文档存在，本地安装未验证。来源：2026-12-22 项目对话及仓库文档。
+
+## 2026-12-23 学习工作流增量
+- 期末复习工作台：按指定教材组织知识点与题目；记录已提交题目、掌握程度和错题，推荐同类练习并安排间隔复测。答题偏好为简洁、覆盖完整得分点、优先核对教材依据。希望对话中的题目也能归档到工作台；跨界面自动写入能力尚未验证。来源：2026-12-21 至 22 学习工作台及作业讨论。

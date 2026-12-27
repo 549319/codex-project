@@ -1,6 +1,6 @@
 # Personal context / 个人记忆
 
-Updated: 2026-12-23. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
+Updated: 2026-12-28. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
 
 ## 学习
 - 大学期末复习：通信原理、激光原理与技术、信息光学原理。需要面向中国大学生的突击复习工作台。
@@ -34,3 +34,6 @@ Updated: 2026-12-23. Public-safe, user-authorized summary; not a complete chat e
 
 ## 2026-12-23 学习工作流增量
 - 期末复习工作台：按指定教材组织知识点与题目；记录已提交题目、掌握程度和错题，推荐同类练习并安排间隔复测。答题偏好为简洁、覆盖完整得分点、优先核对教材依据。希望对话中的题目也能归档到工作台；跨界面自动写入能力尚未验证。来源：2026-12-21 至 22 学习工作台及作业讨论。
+
+## 2026-12-28 创作质量工作流增量
+- 高质量创作偏好（来源：2026-12-27 开发质量要求）：先研究真实参考并建立可运行初版，再以实际渲染、放大细节、逐帧检查或交互试玩进行迭代；优先修复影响整体质量的问题，必要时重做。使用快速预览节省资源，预留最终高质量渲染时间；交付前尽可能进行独立审查与复验，明确不足和无法验证的部分。此为工作要求，不代表任何作品已通过验收。

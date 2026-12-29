@@ -1,6 +1,6 @@
 # Personal context / 个人记忆
 
-Updated: 2026-12-28. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
+Updated: 2026-12-30. Public-safe, user-authorized summary; not a complete chat export. Historical project claims require verification against actual files.
 
 ## 学习
 - 大学期末复习：通信原理、激光原理与技术、信息光学原理。需要面向中国大学生的突击复习工作台。
@@ -37,3 +37,6 @@ Updated: 2026-12-28. Public-safe, user-authorized summary; not a complete chat e
 
 ## 2026-12-28 创作质量工作流增量
 - 高质量创作偏好（来源：2026-12-27 开发质量要求）：先研究真实参考并建立可运行初版，再以实际渲染、放大细节、逐帧检查或交互试玩进行迭代；优先修复影响整体质量的问题，必要时重做。使用快速预览节省资源，预留最终高质量渲染时间；交付前尽可能进行独立审查与复验，明确不足和无法验证的部分。此为工作要求，不代表任何作品已通过验收。
+
+## 2026-12-30 小说创作质量偏好增量
+- 小说创作追求原创性与高水平文笔，不局限于模仿标杆；重视人物立体性、真实感、世界观的深度与规模、叙事吸引力及持续阅读动力。通过反复审阅与打磨减少缺陷。来源：2026-12-29 创作质量要求；属于质量目标，不代表作品已完成或达到该水平。
